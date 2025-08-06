@@ -1,0 +1,826 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <title>Home Page</title>
+    <link rel="stylesheet" href="./assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="./assets/css/slick.min.css">
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <link rel="stylesheet" href="./assets/css/responsive.css">
+    <style>
+        /* Service Start */
+
+        .service_sec {
+            padding-top: 120px;
+            position: relative;
+            background-image: url(../images/service_bg.png);
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+            z-index: 1;
+        }
+
+        .service_sec .service_img {
+            position: absolute;
+            bottom: 50px;
+            right: 0;
+            width: 100%;
+            z-index: -1;
+        }
+
+        .service_sec .service_img img {
+            width: 35%;
+        }
+
+        .service_sec .card {
+            background: #26416B;
+            padding: 30px 25px;
+            border-radius: 15px;
+            border: 0;
+            margin-top: 15px;
+        }
+
+        .service_sec .card .txt h3 {
+            margin: 20px 0;
+        }
+
+        .service_sec .construction_card {
+            background: #1E2E46;
+            padding: 30px 25px;
+            border-radius: 15px;
+            border: 0;
+            margin-top: 15px;
+            height: 100%;
+        }
+
+        .service_sec .construction_card p {
+            margin: 20px 0 30px;
+        }
+
+        .service_sec .construction_card .card_btn a {
+            background: #fff;
+            width: max-content;
+            padding: 0 30px;
+            height: 42px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50px;
+            font-size: 16px;
+            font-weight: 500;
+            line-height: 25px;
+            color: #26416B;
+            transition: all ease-in-out 0.4s;
+        }
+
+        /* Service End */
+    </style>
+
+</head>
+
+<body>
+    <!-- Header Start -->
+    <header data-aos="fade-down" data-aos-duration="2000">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+                <div class="logo">
+                    <a class="navbar-brand" href="./index.html">
+                        <img src="assets/images/logo.png" alt="Logo" class="img-fluid">
+                    </a>
+                </div>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <img src="assets/images/icons/hamburger.png" alt="hamburger" class="img-fluid">
+                    <!-- <span class="navbar-toggler-icon"></span> -->
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item d-flex align-items-center">
+                            <a class="nav-link f-16 f400 text-black-dark" href="javascript:;">About Us</a>
+                        </li>
+                        <li class="nav-item d-flex align-items-center customDropdown">
+                            <a class="nav-link f-16 f400 text-black-dark" href="javascript:;">
+                                Services
+                                <img src="assets/images/downarrow.png" alt="Icon" class="img-fluid ms-2 mb-1">
+                            </a>
+                            <ul class="customDropdown-menu">
+                                <li><a href="#">Service 1</a></li>
+                                <li><a href="#">Service 2</a></li>
+                                <li><a href="#">Service 3</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item d-flex align-items-center customDropdown">
+                            <a class="nav-link f-16 f400 text-black-dark" href="javascript:;">What We Build
+                                <img src="assets/images/downarrow.png" alt="Icon" class="img-fluid ms-2 mb-1">
+                            </a>
+                            <ul class="customDropdown-menu">
+                                <li><a href="#">Service 1</a></li>
+                                <li><a href="#">Service 2</a></li>
+                                <li><a href="#">Service 3</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item d-flex align-items-center">
+                            <a class="nav-link f-16 f400 text-black-dark" href="javascript:;">Portfolio</a>
+                        </li>
+                        <li class="nav-item d-flex align-items-center customDropdown">
+                            <a class="nav-link f-16 f400 text-black-dark" href="javascript:;">
+                                Resources
+                                <img src="assets/images/downarrow.png" alt="Icon" class="img-fluid ms-2 mb-1">
+                            </a>
+                            <ul class="customDropdown-menu">
+                                <li><a href="#">Service 1</a></li>
+                                <li><a href="#">Service 2</a></li>
+                                <li><a href="#">Service 3</a></li>
+                            </ul>
+                        </li>
+                        <li class="header_btn">
+                            <a href="javasctript:;" class="f-16 f400 text-black">
+                                Contact Us
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <!-- Header End -->
+    <!-- Banner Start -->
+    <section class="banner_sec">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-7 col-12">
+                    <div class="txt">
+                        <h1 class="gloock f-53 mb-lg-4 mb-3">
+                            <span data-aos="fade-right" data-aos-duration="1000" data-aos-delay="0">
+                                Creating Exceptional Homes
+                            </span>
+                            <span data-aos="fade-right" data-aos-duration="1000" data-aos-delay="500">
+                                with Unmatched Quality
+                            </span>
+                        </h1>
+
+                        <ul class="p-0 mb-5">
+                            <li class="d-flex align-items-center gap-3 mb-3" data-aos="fade-right"
+                                data-aos-duration="1000" data-aos-delay="700">
+                                <img src="./assets/images/icons/check_img.png" alt="Icons" class="img-fluid">
+                                <p class="poppins text-black f-16 f400 mb-0">5 Year Warranty on Workmanship</p>
+                            </li>
+                            <li class="d-flex align-items-center gap-3 mb-3" data-aos="fade-right"
+                                data-aos-duration="1000" data-aos-delay="900">
+                                <img src="./assets/images/icons/check_img.png" alt="Icons" class="img-fluid">
+                                <p class="poppins text-black f-16 f400 mb-0">Every Project is Run by a Team of Experts
+                                </p>
+                            </li>
+                            <li class="d-flex align-items-center gap-3 mb-3" data-aos="fade-right"
+                                data-aos-duration="1000" data-aos-delay="1100">
+                                <img src="./assets/images/icons/check_img.png" alt="Icons" class="img-fluid">
+                                <p class="poppins text-black f-16 f400 mb-0">We Save You Time, Money, and Space</p>
+                            </li>
+                        </ul>
+                        <div class="d-flex align-items-center gap-3">
+                            <div class="sec_btnOne" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="1300">
+                                <a href="javscript:;" class="poppins">
+                                    Take a Tour
+                                </a>
+                            </div>
+                            <div class="sec_btnTwo" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="1500">
+                                <a href="javascript:;" class="poppins">
+                                    Discover More
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-5 col-12">
+                    <div class="sec_img">
+                        <img src="assets/images/banner_img.png" alt="image" class="img-fluid d-block ms-auto">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Banner End -->
+    <!-- Get In Touch Start -->
+    <section class="get_in_touch_sec">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-5 col-12" data-aos="fade-right" data-aos-duration="2000" data-aos-delay="1700">
+                    <div class="txt">
+                        <h2 class="f-50 text-white gloock mb-3">Get In Touch!</h2>
+                        <p class="f-16 f300 text-white mb-0">
+                            We design luxury custom homes and renovations in Toronto, blending timeless beauty with
+                            lasting quality—172 projects and counting.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-lg-7 col-12" data-aos="fade-left" data-aos-duration="2000" data-aos-delay="1900">
+                    <form>
+                        <div class="d-flex align-items-center justify-content-center gap-md-3 get_in_touch_inps"
+                            data-aos="fade-left" data-aos-duration="2000" data-aos-delay="2100">
+                            <div class="name w-100">
+                                <input type="text" placeholder="Full Name" required>
+                            </div>
+                            <div class="email w-100">
+                                <input type="email" placeholder="Email Address" required>
+                            </div>
+                        </div>
+
+                        <div class="d-flex align-items-center justify-content-center gap-md-3 get_in_touch_inps"
+                            data-aos="fade-left" data-aos-delay="2300" data-aos-duration="2000">
+                            <div class="number w-100">
+                                <input type="number" placeholder="Phone Number" required>
+                            </div>
+                            <div class="projectType w-100">
+                                <select required>
+                                    <option value="" disabled selected>Project Type</option>
+                                    <option value="renovation">Renovation</option>
+                                    <option value="new_build">New Build</option>
+                                    <option value="commercial">Commercial</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="btn w-100 p-0" data-aos="zoom-in-up" data-aos-delay="2500" data-aos-duration="2000">
+                            <button>Submit</button>
+                        </div>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- Get In Touch End -->
+    <!-- About US Start -->
+    <section class="about_us_sec">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 col-12">
+                    <div class="img" data-aos="zoom-in-up" data-aos-delay="500" data-aos-duration="2000">
+                        <img src="assets/images/about-us-img.png" alt="About Us Image" class="img-fluid">
+                    </div>
+                </div>
+                <div class="col-lg-6 col-12">
+                    <div class="txt ps-lg-4">
+                        <p class="f-16 f400 text-black poppins mb-0" data-aos="fade-down" data-aos-delay="500"
+                            data-aos-duration="2000">ABOUT US</p>
+                        <h2 class="f-53 gloock mb-4" data-aos="fade-left" data-aos-delay="700" data-aos-duration="2000">
+                            Award <span class="gradient-text">Winning</span> Custom Home
+                            Builder</h2>
+                        <p class="f-16 f400 poppins mb-3 mb-lg-5" data-aos="fade-left" data-aos-delay="900"
+                            data-aos-duration="2000">Servicing Mississauga, Oakville & Burlington When she
+                            reached
+                            the first hills
+                            the Italic Mountains, she had a last view back on the skyline o the hometown
+                            she reached the first hills.</p>
+                        <div class="d-flex flex-wrap align-items-center gap-3">
+                            <div class="sec_btnOne" data-aos="fade-up" data-aos-duration="2000" data-aos-delay="1100">
+                                <a href="javscript:;" class="poppins">
+                                    Custom Homes
+                                </a>
+                            </div>
+                            <div class="sec_btnTwo" data-aos="fade-up" data-aos-duration="2000" data-aos-delay="1300">
+                                <a href="javascript:;" class="poppins">
+                                    Home Renovations
+                                </a>
+                            </div>
+                        </div>
+                        <div class="d-flex align-items-center gap-2 gap-xxl-5 pt-4">
+                            <div class="d-flex align-items-center gap-3 pt-4" data-aos="fade-up"
+                                data-aos-duration="2000" data-aos-delay="1500">
+                                <div class="img">
+                                    <img src="assets/images/client-img.png" alt="Client Image" class="img-fluid">
+                                </div>
+                                <div class="profile_txt">
+                                    <h6 class="text-black-dark f-18 f500 mb-0">Jacob Thomas</h6>
+                                    <p class="f-14 f300 text-black-dark mb-0">Founder</p>
+                                </div>
+                            </div>
+                            <div class="sign" data-aos="fade-up" data-aos-duration="2000" data-aos-delay="1700">
+                                <img src="assets/images/sign.png" alt="Sign" class="img-fluid">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- About US End -->
+    <!-- Service Start -->
+    <section class="service_sec">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6 col-12">
+                    <div class="txt">
+                        <p class="f-16 f400 text-black poppins mb-0" data-aos="fade-down" data-aos-delay="500"
+                            data-aos-duration="2000">SERVICES</p>
+                        <h2 class="f-53 gloock mb-4" data-aos="fade-left" data-aos-delay="700" data-aos-duration="2000">
+                            Building Dreams with
+                            Expert Precision
+                        </h2>
+                        <p class="f-16 f400 poppins mb-5" data-aos="fade-left" data-aos-delay="900"
+                            data-aos-duration="2000">Then she reached the first hills of the Italic Mountains, she
+                            had a last
+                            view back on the skyline of her hometown.</p>
+                    </div>
+                    <div class="service_img" data-aos="zoom-up" data-aos-delay="1100" data-aos-duration="2000">
+                        <img src="assets/images/service_img.png" alt="Image" class="img-fluid">
+                    </div>
+                </div>
+                <div class="col-lg-6 col-12">
+                    <div class="row">
+                        <div class="col-md-6 col-12 ps-md-0">
+                            <div class="card" data-aos="fade-down" data-aos-duration="2000" data-aos-delay="700">
+                                <div class="img">
+                                    <img src="assets/images/icons/service_icon1.png" alt="Icon" class="img-fluid"
+                                        width="60" height="60">
+                                </div>
+                                <div class="card_txt">
+                                    <h3 class="f-24 text-white gloock">Design And Build</h3>
+                                    <p class="f-15 f300 poppins text-light-white mb-0">When she reached the first hills
+                                        the
+                                        Italic Mountains, she had a last view back
+                                        on the skyline of her hometown.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-12 ps-md-0">
+                            <div class="card" data-aos="fade-up" data-aos-duration="2000" data-aos-delay="900">
+                                <div class="img">
+                                    <img src="assets/images/icons/service_icon2.png" alt="Icon" class="img-fluid"
+                                        width="60" height="60">
+                                </div>
+                                <div class="card_txt">
+                                    <h3 class="f-24 text-white gloock">Custom Home Build</h3>
+                                    <p class="f-15 f300 poppins text-light-white mb-0">When she reached the first hills
+                                        the
+                                        Italic Mountains, she had a last view back
+                                        on the skyline of her hometown.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-12 ps-md-0">
+                            <div class="card h-100" data-aos="fade-down" data-aos-duration="2000" data-aos-delay="1100">
+                                <div class="img">
+                                    <img src="assets/images/icons/service_icon3.png" alt="Icon" class="img-fluid"
+                                        width="60" height="60">
+                                </div>
+                                <div class="card_txt">
+                                    <h3 class="f-24 text-white gloock">Home Renovations</h3>
+                                    <p class="f-15 f300 poppins text-light-white mb-0">When she reached the first hills
+                                        the
+                                        Italic Mountains, she had a last view back
+                                        on the skyline of her hometown.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-12 ps-md-0">
+                            <div class="construction_card" data-aos="fade-up" data-aos-duration="2000"
+                                data-aos-delay="1000">
+                                <h3 class="f-24 text-white gloock">Additions
+                                            And 2nd Storey Constructionss</h3>
+                                <p class="f-15 f300 poppins text-light-white">When she reached the first hills the
+                                    Italic Mountains, she had a last view back on
+                                    the skyline of her hometown.</p>
+                                <div class="card_btn">
+                                    <a href="telto:;">
+                                        Request a Call
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Service End -->
+    <!-- Where service Start -->
+    <section class="where_service_sec">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <div class="txt text-center">
+                        <h2 class="f-53 gloock mb-0 mb-md-4 pb-lg-5" data-aos="fade-up" data-aos-delay="300"
+                            data-aos-duration="2000">Where We Service</h2>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 col-12">
+                    <div class="card border-0" data-aos="zoom-up" data-aos-delay="400" data-aos-duration="2000">
+                        <div class="img">
+                            <img src="assets/images/serve1.png" alt="Serve Image" class="img-fluid">
+                        </div>
+                        <div class="txt pt-3">
+                            <h3 class="f-22 f600 text-blue text-center mb-0">Oakville</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 col-12">
+                    <div class="card border-0" data-aos="zoom-up" data-aos-delay="600" data-aos-duration="2000">
+                        <div class="img">
+                            <img src="assets/images/serve2.png" alt="Serve Image" class="img-fluid">
+                        </div>
+                        <div class="txt pt-3">
+                            <h3 class="f-22 f600 text-blue text-center mb-0">Burlington</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 col-12">
+                    <div class="card border-0" data-aos="zoom-up" data-aos-delay="800" data-aos-duration="2000">
+                        <div class="img">
+                            <img src="assets/images/serve3.png" alt="Serve Image" class="img-fluid">
+                        </div>
+                        <div class="txt pt-3">
+                            <h3 class="f-22 f600 text-blue text-center mb-0">Toronto</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 col-12">
+                    <div class="card border-0" data-aos="zoom-up" data-aos-delay="1000" data-aos-duration="2000">
+                        <div class="img">
+                            <img src="assets/images/serve4.png" alt="Serve Image" class="img-fluid">
+                        </div>
+                        <div class="txt pt-3">
+                            <h3 class="f-22 f600 text-blue text-center mb-0">Mississauga</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Where service End -->
+    <!-- Portfolio Start -->
+    <section class="portfolio_sec">
+        <div class="row">
+            <div class="col-12">
+                <div class="txt text-center mb-5">
+                    <p class="f-16 f400 text-black poppins mb-0" data-aos="fade-up" data-aos-delay="300"
+                        data-aos-duration="2000">Portfolio</p>
+                    <h2 class="f-53 gloock mb-4" data-aos="fade-up" data-aos-delay="500" data-aos-duration="2000">Our
+                        Recent Projects</h2>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6 col-12 p-0">
+                <div class="card" data-aos="zoom-up" data-aos-delay="500" data-aos-duration="2000">
+                    <div class="img">
+                        <img src="assets/images/portfolio1.png" alt="Portfolio Image" class="img-fluid w-100">
+                    </div>
+                    <div class="txt">
+                        <h3 class="f-28 text-white f600 mb-0">WEST LAKES 1&2</h3>
+                        <p class="f-14 f300 text-white">191,500 square feet - Salt Lake City, UT</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6 col-12 p-0">
+                <div class="card" data-aos="zoom-up" data-aos-delay="700" data-aos-duration="2000">
+                    <div class="img">
+                        <img src="assets/images/portfolio2.png" alt="Portfolio Image" class="img-fluid w-100">
+                    </div>
+                    <div class="txt">
+                        <h3 class="f-28 text-white f600 mb-0">WEST LAKES 1&2</h3>
+                        <p class="f-14 f300 text-white">191,500 square feet - Salt Lake City, UT</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6 col-12 p-0">
+                <div class="card" data-aos="zoom-up" data-aos-delay="900" data-aos-duration="2000">
+                    <div class="img">
+                        <img src="assets/images/portfolio3.png" alt="Portfolio Image" class="img-fluid w-100">
+                    </div>
+                    <div class="txt">
+                        <h3 class="f-28 text-white f600 mb-0">WEST LAKES 1&2</h3>
+                        <p class="f-14 f300 text-white">191,500 square feet - Salt Lake City, UT</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6 col-12 p-0">
+                <div class="card" data-aos="zoom-up" data-aos-delay="1100" data-aos-duration="2000">
+                    <div class="img">
+                        <img src="assets/images/portfolio4.png" alt="Portfolio Image" class="img-fluid w-100">
+                    </div>
+                    <div class="txt">
+                        <h3 class="f-28 text-white f600 mb-0">WEST LAKES 1&2</h3>
+                        <p class="f-14 f300 text-white">191,500 square feet - Salt Lake City, UT</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6 col-12 p-0">
+                <div class="card" data-aos="zoom-up" data-aos-delay="1300" data-aos-duration="2000">
+                    <div class="img">
+                        <img src="assets/images/portfolio5.png" alt="Portfolio Image" class="img-fluid w-100">
+                    </div>
+                    <div class="txt">
+                        <h3 class="f-28 text-white f600 mb-0">WEST LAKES 1&2</h3>
+                        <p class="f-14 f300 text-white">191,500 square feet - Salt Lake City, UT</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6 col-12 p-0">
+                <div class="card" data-aos="zoom-up" data-aos-delay="1500" data-aos-duration="2000">
+                    <div class="img">
+                        <img src="assets/images/portfolio6.png" alt="Portfolio Image" class="img-fluid w-100">
+                    </div>
+                    <div class="txt">
+                        <h3 class="f-28 text-white f600 mb-0">WEST LAKES 1&2</h3>
+                        <p class="f-14 f300 text-white">191,500 square feet - Salt Lake City, UT</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6 col-12 p-0">
+                <div class="card" data-aos="zoom-up" data-aos-delay="1700" data-aos-duration="2000">
+                    <div class="img">
+                        <img src="assets/images/portfolio7.png" alt="Portfolio Image" class="img-fluid w-100">
+                    </div>
+                    <div class="txt">
+                        <h3 class="f-28 text-white f600 mb-0">WEST LAKES 1&2</h3>
+                        <p class="f-14 f300 text-white">191,500 square feet - Salt Lake City, UT</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6 col-12 p-0">
+                <div class="card" data-aos="zoom-up" data-aos-delay="1900" data-aos-duration="2000">
+                    <div class="img">
+                        <img src="assets/images/portfolio8.png" alt="Portfolio Image" class="img-fluid w-100">
+                    </div>
+                    <div class="txt">
+                        <h3 class="f-28 text-white f600 mb-0">WEST LAKES 1&2</h3>
+                        <p class="f-14 f300 text-white">191,500 square feet - Salt Lake City, UT</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Portfolio End -->
+    <!-- Testimonials Start -->
+    <section class="testimonials_sec">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-7 col-12"></div>
+                <div class="col-lg-5 col-12">
+                    <div class="txt">
+                        <h2 class="f-43 gloock mb-4 pb-lg-3" data-aos="fade-left" data-aos-delay="500"
+                            data-aos-duration="2000">What They’re Talking AboutWoodcastle Homes?</h2>
+                    </div>
+                    <div class="testimonials_slider" data-aos="fade-left" data-aos-delay="700" data-aos-duration="2000">
+                        <div>
+                            <div class="slide">
+                                <div class="quote_img">
+                                    <img src="assets/images/icons/quote.png" alt="quote" class="img-fluid">
+                                </div>
+                                <div class="txt">
+                                    <p class="f-16 f300 text-light mb-0 mt-2 mb-3">
+                                        She packed her seven versalia, put her initial into the belt and made herself on
+                                        the way. When she reached the first hills of the Italic Mountains, she had a
+                                        last view back on the skyline of her hometown Bookmarksgrove, the headline of
+                                        Alphabet Village and the subline of her own road.
+                                    </p>
+                                    <div class="d-flex align-items-center gap-3 pt-2">
+                                        <div class="img">
+                                            <img src="assets/images/client-img.png" alt="Client Image"
+                                                class="img-fluid">
+                                        </div>
+                                        <div class="txt">
+                                            <h6 class="text-black-dark f-18 f500 mb-0">Jacob Thomas</h6>
+                                            <p class="f-14 f300 text-black-dark mb-0">Founder</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="slide">
+                                <div class="quote_img">
+                                    <img src="assets/images/icons/quote.png" alt="quote" class="img-fluid">
+                                </div>
+                                <div class="txt">
+                                    <p class="f-16 f300 text-light mb-0 mt-2 mb-3">
+                                        She packed her seven versalia, put her initial into the belt and made herself on
+                                        the way. When she reached the first hills of the Italic Mountains, she had a
+                                        last view back on the skyline of her hometown Bookmarksgrove, the headline of
+                                        Alphabet Village and the subline of her own road.
+                                    </p>
+                                    <div class="d-flex align-items-center gap-3 pt-2">
+                                        <div class="img">
+                                            <img src="assets/images/client-img.png" alt="Client Image"
+                                                class="img-fluid">
+                                        </div>
+                                        <div class="txt">
+                                            <h6 class="text-black-dark f-18 f500 mb-0">Jacob Thomas</h6>
+                                            <p class="f-14 f300 text-black-dark mb-0">Founder</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="slide">
+                                <div class="quote_img">
+                                    <img src="assets/images/icons/quote.png" alt="quote" class="img-fluid">
+                                </div>
+                                <div class="txt">
+                                    <p class="f-16 f300 text-light mb-0 mt-2 mb-3">
+                                        She packed her seven versalia, put her initial into the belt and made herself on
+                                        the way. When she reached the first hills of the Italic Mountains, she had a
+                                        last view back on the skyline of her hometown Bookmarksgrove, the headline of
+                                        Alphabet Village and the subline of her own road.
+                                    </p>
+                                    <div class="d-flex align-items-center gap-3 pt-2">
+                                        <div class="img">
+                                            <img src="assets/images/client-img.png" alt="Client Image"
+                                                class="img-fluid">
+                                        </div>
+                                        <div class="txt">
+                                            <h6 class="text-black-dark f-18 f500 mb-0">Jacob Thomas</h6>
+                                            <p class="f-14 f300 text-black-dark mb-0">Founder</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Testimonials End -->
+    <!-- Small Banner Start -->
+    <section class="small_banner_sec">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <div class="small_banner_sec">
+                        <div class="txt text-center">
+                            <h2 class="f-43 f600 mb-4 text-white" data-aos="fade-up" data-aos-delay="500"
+                                data-aos-duration="2000">Ready to Build Your Dream Home?</h2>
+                            <div class="cta_btn" data-aos="fade-up" data-aos-delay="800" data-aos-duration="2000">
+                                <a href="telto:;">
+                                    Request a Meeting
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Small Banner End -->
+    <!-- Footer Start -->
+    <footer class="footer_sec">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-5 col-12">
+                    <div class="d-flex align-items-center gap-3" data-aos="fade-up" data-aos-delay="900"
+                        data-aos-duration="2000">
+                        <div class="logo">
+                            <a href="./index.html">
+                                <img src="assets/images/logo.png" alt="Logo" class="img-fluid">
+                            </a>
+                        </div>
+                        <div class="txt">
+                            <p class="f-15 f300 poppins text-light-white mb-0 pe-lg-5">
+                                When she reached the first hills the Italic Mountains, she had a last view back
+                                on the skyline of her hometown.
+                            </p>
+                        </div>
+                    </div>
+                    <ul class="d-flex align-items-center gap-3 flex-wrap p-0 mt-5" data-aos="fade-up"
+                        data-aos-delay="1100" data-aos-duration="2000">
+                        <li>
+                            <a href="javascript:;">
+                                <img src="assets/images/icons/facebook.png" alt="facebook">
+                            </a>
+                        </li>
+                        <li>
+                            <a href="javascript:;">
+                                <img src="assets/images/icons/instagram.png" alt="instagram">
+                            </a>
+                        </li>
+                        <li>
+                            <a href="javascript:;">
+                                <img src="assets/images/icons/linkedin.png" alt="linkedin">
+                            </a>
+                        </li>
+                        <li>
+                            <a href="javascript:;">
+                                <img src="assets/images/icons/twitter.png" alt="twitter">
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="col-7">
+                    <div class="row">
+                        <div class="col-lg-4 col-12" data-aos="fade-up" data-aos-delay="1300" data-aos-duration="2000">
+                            <h3 class="f-24 f600 text-white mb-4">Useful Links</h3>
+                            <ul class="p-0">
+                                <li class="mb-2">
+                                    <a href="javascript:;" class="f-16 f400 text-white">
+                                        About Us
+                                    </a>
+                                </li>
+                                <li class="mb-2">
+                                    <a href="javascript:;" class="f-16 f400 text-white">
+                                        Services
+                                    </a>
+                                </li>
+                                <li class="mb-2">
+                                    <a href="javascript:;" class="f-16 f400 text-white">
+                                        What We Build
+                                    </a>
+                                </li>
+                                <li class="mb-2">
+                                    <a href="javascript:;" class="f-16 f400 text-white">
+                                        Portfolio
+                                    </a>
+                                </li>
+                                <li class="mb-2">
+                                    <a href="javascript:;" class="f-16 f400 text-white">
+                                        Resources
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="col-lg-4 col-12" data-aos="fade-up" data-aos-delay="1500" data-aos-duration="2000">
+                            <h3 class="f-24 f600 text-white mb-4">Services</h3>
+                            <ul class="p-0">
+                                <li class="mb-2">
+                                    <a href="javascript:;" class="f-16 f400 text-white">
+                                        Custom Homes
+                                    </a>
+                                </li>
+                                <li class="mb-2">
+                                    <a href="javascript:;" class="f-16 f400 text-white">
+                                        Home Renovations
+                                    </a>
+                                </li>
+                                <li class="mb-2">
+                                    <a href="javascript:;" class="f-16 f400 text-white">
+                                        Architecture
+                                    </a>
+                                </li>
+                                <li class="mb-2">
+                                    <a href="javascript:;" class="f-16 f400 text-white">
+                                        Interior Design
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="col-lg-4 col-12" data-aos="fade-up" data-aos-delay="1700" data-aos-duration="2000">
+                            <h3 class="f-24 f600 text-white mb-4">Contact Us</h3>
+                            <ul class="p-0">
+                                <li class="mb-2 mb-sm-3">
+                                    <a href="mailto:;" class="d-flex align-items-center gap-2">
+                                        <div class="icon">
+                                            <img src="assets/images/icons/mail.png" alt="Mail">
+                                        </div>
+                                        <span class="f500 f-16 text-light-white">Info@website.com</span>
+                                    </a>
+                                </li>
+                                <li class="mb-2 mb-sm-3">
+                                    <a href="tel:;" class="d-flex align-items-center gap-2">
+                                        <div class="icon">
+                                            <img src="assets/images/icons/phone.png" alt="phone">
+                                        </div>
+                                        <span class="f500 f-16 text-light-white">+123 456 7899</span>
+                                    </a>
+                                </li>
+                                <li class="mb-2 mb-sm-3">
+                                    <a href="javscript:;" class="d-flex align-items-start gap-2">
+                                        <div class="icon">
+                                            <img src="assets/images/icons/location.png" alt="location"
+                                                class="img-fluid">
+                                        </div>
+                                        <span class="f500 f-16 text-light-white">155 Queen Street East Mississauga,
+                                            ON L5G 4W2</span>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12">
+                    <div class="text-center mt-5 pt-3">
+                        <p class="f-16 poppins f300">© Copyright of Woodcastle Homes 2025 . All right reserved.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- Footer End -->
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="./assets/js/jquery.js"></script>
+    <script src="./assets/js/bootstrap.min.js"></script>
+    <script src="./assets/js/slick.min.js"></script>
+    <script src="./assets/js/script.js"></script>
+
+    <script>
+        AOS.init();
+    </script>
+</body>
+
+</html>
